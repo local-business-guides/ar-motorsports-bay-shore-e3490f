@@ -24,6 +24,7 @@
 - [Choosing the Best Motorsports Option in Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/best-motorsports/): Compare the best motorsports fit for your needs at AR Motorsports in Bay Shore. Review cars, trucks and SUVs, then call to plan your visit.
 
 ## Newsroom
+- [Bay Shore Drivers Can Explore Affordable Pre-Owned Options in New AR Motorsports Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-explore-affordable-pre-owned/): AR Motorsports released a Bay Shore vehicle guide, with a companion YouTube video, podcast episode and audio version on SoundCloud. (2026-12-01)
 - [Bay Shore Drivers Can Read AR Motorsports' New Local Vehicle Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-read-ar-motorsports-new/): AR Motorsports has published a Bay Shore guide for pre-owned vehicle shoppers, with a video, podcast episode and SoundCloud audio version also released. (2026-12-01)
 - [AR Motorsports Publishes Guide on Motorsports NY Near Me](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-11-24-ar-motorsports-publishes-guide-on-motorsports-ny/): AR Motorsports published a guide on “motorsports ny near me,” with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-24)
 - [AR Motorsports Publishes Guide to Local Motorsports NY Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-11-24-ar-motorsports-publishes-guide-to-local/): AR Motorsports has published a Bay Shore guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-24)
@@ -40,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/rss.xml)
-- [Main resource site](https://ar-motorsports-bay-shore.localwebsites.chatgpt.site/about)
+- [Main resource site](https://ar-motorsports-bay-shore.localwebsites.chatgpt.site)
