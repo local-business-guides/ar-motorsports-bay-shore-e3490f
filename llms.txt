@@ -12,8 +12,8 @@
 - Used car dealer
 
 ## Guides
-- [motorsports Bay Shore NY: Used Vehicle Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/motorsports-bay-shore-ny/): Search motorsports Bay Shore NY at AR Motorsports for used cars, trucks and SUVs. Make a practical shortlist, then call our Bay Shore team today.
 - [Powersports Dealer Long Island](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/powersports-dealer-long-island/): If you are searching for a powersports dealer on Long Island, start by confirming that the seller has the vehicle you want and can explain its condition
+- [motorsports Bay Shore NY: Used Vehicle Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/motorsports-bay-shore-ny/): Search motorsports Bay Shore NY at AR Motorsports for used cars, trucks and SUVs. Make a practical shortlist, then call our Bay Shore team today.
 - [Motorcycle Service in Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/motorcycle-service-bay-shore/): For motorcycle service in Bay Shore, choose a provider that confirms it works on your bike and can explain what it will inspect before it starts.
 - [ATV Repair Long Island](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/atv-repair-long-island/): If you are looking for atv repair long island, begin by confirming that the shop works on your ATV’s make, model, and type of problem.
 - [Motorcycle Repair Near Me in Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/motorcycle-repair-near-me-bay-shore/): If you're searching for motorcycle repair near me in bay shore, start by checking that a shop currently services motorcycles and works on your bike's make and
@@ -25,7 +25,6 @@
 - [How Much Does a Used Sedan Cost in Bay Shore?](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/how-much-does-a-used-sedan-cost-in-bay-shore/): If you're asking, "how much does a used sedan cost in bay shore?" there isn't one fixed price for every car.
 - [Used Minivans in Bay Shore for Growing Families](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/used-minivans-in-bay-shore-for-growing-families/): If you're looking for used minivans in Bay Shore for a growing family, start with the number of seats you need, the space for car seats and gear, and the
 - [What to Ask a Dealer Before Buying in Bay Shore?](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/what-to-ask-a-dealer-before-buying-in-bay-shore/): If you're asking "what to ask a dealer before buying in bay shore," start with the vehicle's history and condition, the full out-the-door cost, the title and
-- [Used Work Vans in Bay Shore for Contractors](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/used-work-vans-in-bay-shore-for-contractors/): If you're looking for used work vans in Bay Shore for contractors, start with the van's cargo space, mechanical condition, service records, and total ownershi
 - [Affordable motorsports ny Bay Shore | AR Motorsports](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/affordable-motorsports-ny-bay-shore/): Searching affordable motorsports ny Bay Shore? Discuss pre-owned options and financing at AR Motorsports in Bay Shore. Call to talk through your vehicle needs
 - [motorsports ny in bay shore: Questions to Ask](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/motorsports-ny-in-bay-shore/): Explore motorsports ny in bay shore at AR Motorsports, compare pre-owned cars, trucks and SUVs, and call to discuss options for your plans in Bay Shore.
 - [best motorsports ny Bay Shore | AR Motorsports](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/best-motorsports-ny-bay-shore/): Searching best motorsports ny Bay Shore? Compare cars, trucks, and SUVs with a personal approach at AR Motorsports in Bay Shore. Call today.
@@ -37,6 +36,7 @@
 - [Choosing the Best Motorsports Option in Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/best-motorsports/): Compare the best motorsports fit for your needs at AR Motorsports in Bay Shore. Review cars, trucks and SUVs, then call to plan your visit.
 
 ## Newsroom
+- [Bay Shore Shoppers Can Read AR Motorsports' New Guide Before Choosing a Powersports Dealer](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-14-bay-shore-shoppers-can-read-ar-motorsports-new/): AR Motorsports has released a Long Island powersports dealer guide, with companion video and audio editions for local readers. (2026-12-14)
 - [Bay Shore Drivers Can Explore Affordable Pre-Owned Options in New AR Motorsports Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-explore-affordable-pre-owned/): AR Motorsports released a Bay Shore vehicle guide, with a companion YouTube video, podcast episode and audio version on SoundCloud. (2026-12-01)
 - [Bay Shore Drivers Can Read AR Motorsports' New Local Vehicle Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-read-ar-motorsports-new/): AR Motorsports has published a Bay Shore guide for pre-owned vehicle shoppers, with a video, podcast episode and SoundCloud audio version also released. (2026-12-01)
 - [AR Motorsports Publishes Guide on Motorsports NY Near Me](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-11-24-ar-motorsports-publishes-guide-on-motorsports-ny/): AR Motorsports published a guide on “motorsports ny near me,” with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-24)
@@ -54,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/rss.xml)
-- [Main resource site](https://ar-motorsports-bay-shore.localwebsites.chatgpt.site)
+- [Main resource site](https://ar-motorsports-bay-shore.localwebsites.chatgpt.site/news/2026-12-03-bay-shore-drivers-get-a-new-local-guide-youtube-video-and)
