@@ -23,6 +23,7 @@
 - [Choosing the Best Motorsports Option in Bay Shore](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/best-motorsports/): Compare the best motorsports fit for your needs at AR Motorsports in Bay Shore. Review cars, trucks and SUVs, then call to plan your visit.
 
 ## Newsroom
+- [Choosing a Car, Truck or SUV? New Resource Covers Used Car Dealers in Suffolk County](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-17-choosing-a-car-truck-or-suv-new-resource-covers/): AR Motorsports has shared new information about used car dealers in Suffolk County in written, video, podcast and audio formats. (2026-12-17)
 - [Bay Shore Shoppers Can Read AR Motorsports' New Guide Before Choosing a Powersports Dealer](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-14-bay-shore-shoppers-can-read-ar-motorsports-new/): AR Motorsports has released a Long Island powersports dealer guide, with companion video and audio editions for local readers. (2026-12-14)
 - [Bay Shore Drivers Can Explore Affordable Pre-Owned Options in New AR Motorsports Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-explore-affordable-pre-owned/): AR Motorsports released a Bay Shore vehicle guide, with a companion YouTube video, podcast episode and audio version on SoundCloud. (2026-12-01)
 - [Bay Shore Drivers Can Read AR Motorsports' New Local Vehicle Guide](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/2026-12-01-bay-shore-drivers-can-read-ar-motorsports-new/): AR Motorsports has published a Bay Shore guide for pre-owned vehicle shoppers, with a video, podcast episode and SoundCloud audio version also released. (2026-12-01)
@@ -41,4 +42,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ar-motorsports-bay-shore-e3490f/news/rss.xml)
-- [Main resource site](https://ar-motorsports-bay-shore-showroom.localwebsites.chatgpt.site)
+- [Main resource site](https://ar-motorsports-bay-shore.localwebsites.chatgpt.site)
